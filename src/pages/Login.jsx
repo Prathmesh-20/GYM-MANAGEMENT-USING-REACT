@@ -1,14 +1,19 @@
 function Login() {
   return (
-    <div className="page">
-      <h1>Member Login</h1>
+    <div className="login-container">
+      <div className="login-overlay">
+        <div className="login-box">
+          <h1>Welcome Back</h1>
+          <p>Login to access your fitness journey</p>
 
-      <form className="form">
-        <input type="email" placeholder="Email" />
-        <input type="password" placeholder="Password" />
+          <form className="form">
+            <input type="email" placeholder="Enter Email" />
+            <input type="password" placeholder="Enter Password" />
 
-        <button>Login</button>
-      </form>
+            <button type="submit">Login</button>
+          </form>
+        </div>
+      </div>
     </div>
   );
 }
